@@ -1,0 +1,12 @@
+require('dotenv').config();
+const path=require('path');const express=require('express');const helmet=require('helmet');const cors=require('cors');const cookieParser=require('cookie-parser');const {rateLimit}=require('express-rate-limit');const pool=require('./config/db');const auth=require('./routes/auth');const procedures=require('./routes/procedures');const {requireAuth}=require('./middleware/auth');
+if(!process.env.JWT_SECRET||process.env.JWT_SECRET.length<32)throw new Error('JWT_SECRET doit contenir au moins 32 caractères aléatoires.');
+const app=express();app.disable('x-powered-by');app.use(helmet({contentSecurityPolicy:{directives:{defaultSrc:["'self'"],styleSrc:["'self'","'unsafe-inline'"],scriptSrc:["'self'"],imgSrc:["'self'",'data:']}}}));
+app.use(cors({origin:process.env.APP_ORIGIN||false,credentials:true}));app.use(express.json({limit:'20kb'}));app.use(cookieParser());
+const limiter=rateLimit({windowMs:15*60*1000,limit:12,standardHeaders:'draft-7',legacyHeaders:false,message:{error:'Trop de tentatives. Réessayez plus tard.'}});
+app.get('/api/health',async(req,res)=>{try{await pool.query('SELECT 1');res.json({status:'ok',service:'GSIA TOGO ASSISTANT',database:'connected'});}catch{res.status(503).json({status:'error',database:'unavailable'});}});
+app.use('/api/auth',limiter,auth);app.use('/api/procedures',procedures);
+app.get('/api/dashboard',requireAuth,(req,res)=>res.json({message:'Bienvenue dans votre espace GSIA.',nextVersion:'Paiement et accès de 30 jours en préparation.'}));
+app.use(express.static(path.join(__dirname,'../public')));
+app.use((err,req,res,next)=>{console.error(err.message);res.status(500).json({error:'Une erreur est survenue. Veuillez réessayer.'});});
+const port=Number(process.env.PORT||3000);app.listen(port,()=>console.log(`GSIA TOGO ASSISTANT écoute sur le port ${port}`));

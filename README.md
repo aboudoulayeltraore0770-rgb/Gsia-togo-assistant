@@ -33,4 +33,3 @@ Définir temporairement `ADMIN_EMAIL` et `ADMIN_PASSWORD` (14 caractères minimu
 1 000 F CFA d'accompagnement GSIA par démarche. Après confirmation manuelle du paiement, la version 2 ouvrira 30 jours d'accès à une seule démarche, avec toutes les questions complémentaires liées incluses. Les frais GSIA restent distincts des frais officiels de l'État.
 
 Le catalogue actuel est une structure de navigation : aucune liste de pièces, tarif public, délai ou adresse administrative n'est présenté comme officiellement vérifié.
-
