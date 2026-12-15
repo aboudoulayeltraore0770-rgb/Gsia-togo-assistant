@@ -1,8 +1,159 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#123d32"><meta name="description" content="GSIA TOGO ASSISTANT : accompagnement administratif au Togo"><title>GSIA TOGO ASSISTANT</title><link rel="stylesheet" href="/css/style.css"><script src="/js/app.js" defer></script></head><body>
-<header class="top"><a class="brand" href="/"><span class="mark">G</span><span>GSIA <small>TOGO ASSISTANT</small></span></a><nav><a href="#demarches">Démarches</a><a href="#fonctionnement">Fonctionnement</a><button class="btn outline" id="open-login">Connexion</button></nav></header>
-<main><section class="hero"><div><p class="eyebrow">VOTRE ASSISTANT ADMINISTRATIF NUMÉRIQUE</p><h1>Comprendre vos démarches. <em>Avancer sereinement.</em></h1><p class="lead">Un accompagnement clair pour mieux comprendre les démarches administratives au Togo, étape par étape.</p><div class="actions"><button class="btn primary" id="open-register">Créer mon compte</button><a class="btn light" href="#demarches">Découvrir les démarches</a></div><p class="muted">Les informations officielles seront publiées après vérification auprès des services compétents.</p></div><aside class="panel"><div class="star">✦</div><h2>Un accompagnement accessible</h2><ul><li>Explications simples</li><li>Orientation selon votre situation</li><li>Accompagnement écrit et vocal à venir</li></ul><div class="price"><strong>1 000 F CFA</strong><span>par démarche · 30 jours</span></div><p class="tiny">Toutes les questions complémentaires sur la même démarche sont incluses. Paiement validé manuellement par GSIA.</p></aside></section>
-<section class="section" id="demarches"><div class="heading"><div><p class="eyebrow">NOS DOMAINES</p><h2>Choisissez votre démarche</h2></div><p>Catalogue initial. Les procédures détaillées seront ajoutées après vérification des sources officielles.</p></div><div class="cards" id="procedure-list">Chargement des démarches…</div></section>
-<section class="section how" id="fonctionnement"><p class="eyebrow">SIMPLE ET TRANSPARENT</p><h2>Comment fonctionne l’accompagnement ?</h2><div class="steps"><article><b>01</b><h3>Créez votre compte</h3><p>Inscrivez-vous pour accéder à votre espace personnel.</p></article><article><b>02</b><h3>Choisissez une démarche</h3><p>Définissez le sujet précis pour lequel vous souhaitez être accompagné.</p></article><article><b>03</b><h3>Accédez à l’accompagnement</h3><p>Après confirmation du paiement, bénéficiez de 30 jours d’échanges pour cette démarche.</p></article></div></section>
-<div class="notice"><b>Important :</b> les 1 000 F CFA correspondent aux frais d’accompagnement GSIA. Les éventuels frais officiels de l’État sont distincts et seront indiqués séparément lorsqu’ils auront été vérifiés.</div></main><footer><span>© <span id="year"></span> GSIA TOGO ASSISTANT</span><span>Une initiative Gsiastudio · Togo</span></footer>
-<dialog id="auth-dialog" class="modal"><button class="x" id="close-auth">×</button><div class="tabs"><button class="tab active" data-mode="login">Connexion</button><button class="tab" data-mode="register">Inscription</button></div><h2 id="auth-title">Heureux de vous revoir</h2><form id="auth-form"><div id="name-field" class="field hidden"><label for="fullName">Nom complet</label><input id="fullName" name="fullName" minlength="2" maxlength="120"></div><div class="field"><label for="email">Adresse e-mail</label><input id="email" name="email" type="email" required></div><div id="phone-field" class="field hidden"><label for="phone">Téléphone (facultatif)</label><input id="phone" name="phone" type="tel"></div><div class="field"><label for="password">Mot de passe (10 caractères minimum)</label><input id="password" name="password" type="password" minlength="10" required></div><p id="form-message" class="message" role="status"></p><button class="btn primary full" id="auth-submit">Se connecter</button></form><p class="tiny dark">Vos informations servent à gérer votre compte et votre accompagnement.</p></dialog>
-<dialog id="account-dialog" class="modal"><button class="x" id="close-account">×</button><p class="eyebrow">ESPACE CITOYEN</p><h2 id="account-name">Votre espace</h2><p id="account-email" class="muted"></p><div class="account-box"><b>Votre espace est prêt.</b><p>Le paiement Mixx et l’activation des accès de 30 jours seront intégrés dans la prochaine version.</p></div><button class="btn outline full" id="logout">Se déconnecter</button></dialog></body></html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GSIA TOGO ASSISTANT - Vos démarches administratives simplifiées</title>
+<meta name="description" content="Passeport, CNI, Nationalité, Justice, État civil au Togo expliqués simplement. Assistant indépendant, pas un service officiel de l'État.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">🇹🇬 <b>GSIA</b> <span>TOGO ASSISTANT</span></div>
+  <nav>
+    <a href="#demarches">Démarches</a>
+    <a href="#chat">Assistant</a>
+    <a href="#paiement">Paiement</a>
+    <a href="#fonctionnement">Fonctionnement</a>
+  </nav>
+  <a class="btn-small" href="#compte">Connexion</a>
+</header>
+
+<section class="hero">
+  <span class="badge">VOTRE ASSISTANT ADMINISTRATIF NUMÉRIQUE</span>
+  <h1>Comprendre vos démarches.<br><em>Avancer sereinement.</em></h1>
+  <p>Un accompagnement clair pour mieux comprendre les démarches administratives au Togo, étape par étape.</p>
+  <div class="hero-btns">
+    <a class="btn-primary" href="#compte">Créer mon compte</a>
+    <a class="btn-ghost" href="#demarches">Découvrir les démarches ↓</a>
+  </div>
+  <p class="note">⚠️ Assistant indépendant. Ce n'est pas un service officiel de l'État. Les informations officielles sont publiées après vérification auprès des services compétents.</p>
+</section>
+
+<section class="card" id="compte">
+  <h2>👤 Mon compte</h2>
+  <p>Crée ton espace personnel pour suivre ta démarche pendant 30 jours.</p>
+  <input id="nomInput" type="text" placeholder="Ton nom complet">
+  <input id="telInput" type="tel" placeholder="Ton numéro WhatsApp ex: 90 00 00 00">
+  <button onclick="creerCompte()">Créer mon compte</button>
+  <p id="compteMsg" class="success"></p>
+</section>
+
+<section class="card">
+  <h2>Un accompagnement accessible</h2>
+  <ul>
+    <li>✅ Explications simples, sans jargon</li>
+    <li>✅ Orientation selon votre situation</li>
+    <li>✅ Accompagnement écrit + vocal à venir</li>
+  </ul>
+  <div class="price-box"><b>1 000 F CFA</b> par démarche • 30 jours<br><small>Toutes les questions complémentaires sur la même démarche sont incluses. Paiement validé manuellement par GSIA.</small></div>
+</section>
+
+<section class="card" id="demarches">
+  <p class="kicker">NOS DOMAINES</p>
+  <h2>Choisissez votre démarche</h2>
+  <p>Catalogue initial. Chaque fiche indique les pièces, le lieu et les liens officiels.</p>
+  <div id="listeDemarches"></div>
+  <div id="detailDemarche" class="detail"></div>
+</section>
+
+<section class="card" id="chat">
+  <h2>💬 Demande à l'Assistant GSIA</h2>
+  <p>Ex : <i>"passeport"</i>, <i>"CNI"</i>, <i>"nationalité"</i>, <i>"casier"</i>, <i>"naissance"</i></p>
+  <div id="chatBox" class="chatbox"><div class="msg bot">Bonjour ! Quelle démarche veux-tu comprendre ? Tape un mot-clé.</div></div>
+  <div class="chat-input">
+    <input id="chatInput" type="text" placeholder="Écris ta question...">
+    <button onclick="envoyerChat()">Envoyer</button>
+  </div>
+  <button class="btn-voice" onclick="alert('Vocal à venir en Phase 2. Utilise l’écrit pour le moment.')">🎤 Parler (bientôt)</button>
+</section>
+
+<section class="card" id="paiement">
+  <h2>💰 Paiement - 1 000 F CFA</h2>
+  <p><b>Étape 1 :</b> Paie 1 000 F sur <b>92 81 75 93</b> - Mixx by Yas / Flooz</p>
+  <p><b>Étape 2 :</b> Déclare ton paiement ici :</p>
+  <select id="demarchePay"><option>Passeport</option><option>CNI</option><option>Certificat de nationalité</option><option>Casier judiciaire</option><option>Acte de naissance</option></select>
+  <input id="codePay" type="text" placeholder="Code / Référence de transaction">
+  <input id="nomPay" type="text" placeholder="Nom utilisé pour payer">
+  <button onclick="declarerPaiement()">J'ai payé, valider ma demande</button>
+  <p id="payMsg" class="success"></p>
+  <p class="note">Important : les 1 000 F correspondent aux frais d'accompagnement GSIA. Les éventuels frais officiels de l'État sont distincts et seront indiqués séparément lorsqu'ils auront été vérifiés.</p>
+</section>
+
+<section class="card" id="fonctionnement">
+  <p class="kicker">SIMPLE ET TRANSPARENT</p>
+  <h2>Comment fonctionne l'accompagnement ?</h2>
+  <p><b>01 - Créez votre compte</b><br>Inscrivez-vous pour accéder à votre espace personnel.</p>
+  <p><b>02 - Choisissez une démarche</b><br>Définissez le sujet précis pour lequel vous souhaitez être accompagné.</p>
+  <p><b>03 - Accédez à l'accompagnement</b><br>Après confirmation du paiement, bénéficiez de 30 jours d'échanges pour cette démarche.</p>
+</section>
+
+<footer>
+  <b>© GSIA TOGO ASSISTANT</b> - Une initiative GsiaStudio • Togo<br>
+  <small>Assistant indépendant, pas un service officiel de l'État. Vérifiez toujours les informations sur les sites officiels DGDN, ANID et Service Public du Togo.</small><br>
+  <a href="#admin">Espace Admin</a>
+</footer>
+
+<div class="card" id="admin">
+  <h2>🔐 Espace Admin GSIA</h2>
+  <input id="adminPass" type="password" placeholder="Mot de passe admin">
+  <button onclick="ouvrirAdmin()">Voir les demandes</button>
+  <div id="adminList"></div>
+</div>
+
+<script src="procedures.js"></script>
+<script>
+let user = JSON.parse(localStorage.getItem('gsia_user')||'null');
+function creerCompte(){
+  const nom=document.getElementById('nomInput').value.trim();
+  const tel=document.getElementById('telInput').value.trim();
+  if(!nom||!tel){alert('Mets ton nom et ton numéro');return;}
+  user={nom,tel,date:new Date().toLocaleDateString('fr-FR')};
+  localStorage.setItem('gsia_user',JSON.stringify(user));
+  document.getElementById('compteMsg').innerText='✅ Bienvenue '+nom+' ! Ton compte est créé. Choisis maintenant ta démarche.';
+}
+function afficherDemarches(){
+  const box=document.getElementById('listeDemarches');
+  box.innerHTML=window.PROCEDURES.map((p,i)=>`<button class="demarche-btn" onclick="voirDetail(${i})">${p.icone} ${p.titre}<br><small>${p.organisme} • ${p.delai}</small></button>`).join('');
+}
+function voirDetail(i){
+  const p=window.PROCEDURES[i];
+  document.getElementById('detailDemarche').innerHTML=`
+  <h3>${p.icone} ${p.titre}</h3>
+  <p><b>Organisme :</b> ${p.organisme} | <b>Lieu :</b> ${p.lieu} | <b>Type :</b> ${p.type}</p>
+  <p><b>📋 Pièces à fournir :</b></p><ul>${p.pieces.map(x=>`<li><label><input type="checkbox"> ${x}</label></li>`).join('')}</ul>
+  <p><b>💰 Frais officiel :</b> ${p.frais} <br><b>⏱️ Délai :</b> ${p.delai}</p>
+  <p><b>Étapes :</b><ol>${p.etapes.map(x=>`<li>${x}</li>`).join('')}</ol></p>
+  <p><b>🔗 Lien officiel :</b> <a href="${p.lien}" target="_blank">${p.lien}</a><br><small>Dernière vérification : ${p.verifie}</small></p>
+  <button onclick="document.getElementById('paiement').scrollIntoView()">Je veux être accompagné pour cette démarche - 1 000 F</button>`;
+  document.getElementById('detailDemarche').scrollIntoView();
+}
+function envoyerChat(){
+  const inp=document.getElementById('chatInput'); const q=inp.value.toLowerCase(); if(!q) return;
+  const box=document.getElementById('chatBox');
+  box.innerHTML+=`<div class="msg user">${inp.value}</div>`;
+  let rep="Je n'ai pas trouvé cette démarche. Essaie : passeport, CNI, nationalité, casier, naissance. Ou choisis une démarche dans le catalogue ci-dessus.";
+  const found=window.PROCEDURES.find(p=>q.includes(p.motcle) || q.includes(p.titre.toLowerCase()));
+  if(found){ rep=`<b>${found.titre}</b> - ${found.organisme}<br>Pièces : ${found.pieces.slice(0,3).join(', ')}...<br>Frais officiel : ${found.frais}<br>Clique sur la démarche pour voir la liste complète et la checklist.`; }
+  if(q.includes('bonjour')||q.includes('salut')) rep="Bonjour ! 👋 Je suis GSIA, je t'aide pour les démarches au Togo. Dis-moi : passeport, CNI, nationalité ?";
+  if(q.includes('prix')||q.includes('combien')) rep="L'accompagnement GSIA coûte 1 000 F CFA par démarche pour 30 jours. Les frais officiels de l'État sont séparés et indiqués sur chaque fiche.";
+  box.innerHTML+=`<div class="msg bot">${rep}</div>`; inp.value=''; box.scrollTop=box.scrollHeight;
+}
+function declarerPaiement(){
+  const code=document.getElementById('codePay').value.trim(); const nom=document.getElementById('nomPay').value.trim(); const dem=document.getElementById('demarchePay').value;
+  if(!code||!nom){alert('Mets ton nom et le code de transaction');return;}
+  let list=JSON.parse(localStorage.getItem('gsia_paiements')||'[]');
+  list.push({dem,code,nom,date:new Date().toLocaleString('fr-FR'),statut:'En attente'});
+  localStorage.setItem('gsia_paiements',JSON.stringify(list));
+  document.getElementById('payMsg').innerHTML=`✅ Demande enregistrée pour <b>${dem}</b> ! Envoie aussi le code <b>${code}</b> sur WhatsApp au <b>92 81 75 93</b> pour validation rapide. <br><a target="_blank" href="https://wa.me/22892817593?text=${encodeURIComponent('Bonjour GSIA, j’ai payé 1000F pour '+dem+' - Code: '+code+' - Nom: '+nom)}">📲 Envoyer sur WhatsApp</a>`;
+}
+function ouvrirAdmin(){
+  if(document.getElementById('adminPass').value!=='GSIA2026'){alert('Mot de passe incorrect - à changer dans index.html');return;}
+  let list=JSON.parse(localStorage.getItem('gsia_paiements')||'[]');
+  document.getElementById('adminList').innerHTML=list.length?list.map((p,i)=>`<p>${i+1}. ${p.nom} - ${p.dem} - ${p.code} - ${p.date} - ${p.statut}</p>`).join(''):'Aucune demande pour le moment sur ce téléphone. En V2, les demandes seront centralisées.';
+}
+afficherDemarches();
+</script>
+</body>
+</html>
