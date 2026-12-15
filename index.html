@@ -35,7 +35,7 @@
   <h2>👤 Mon compte</h2>
   <p>Crée ton espace personnel pour suivre ta démarche pendant 30 jours.</p>
   <input id="nomInput" type="text" placeholder="Ton nom complet">
-  <input id="telInput" type="tel" placeholder="Ton numéro WhatsApp ex: 90 00 00 00">
+  <input id="telInput" type="tel" placeholder="Ton numéro WhatsApp ex: 92 81 75 93">
   <button onclick="creerCompte()">Créer mon compte</button>
   <p id="compteMsg" class="success"></p>
 </section>
@@ -149,7 +149,7 @@ function declarerPaiement(){
   document.getElementById('payMsg').innerHTML=`✅ Demande enregistrée pour <b>${dem}</b> ! Envoie aussi le code <b>${code}</b> sur WhatsApp au <b>92 81 75 93</b> pour validation rapide. <br><a target="_blank" href="https://wa.me/22892817593?text=${encodeURIComponent('Bonjour GSIA, j’ai payé 1000F pour '+dem+' - Code: '+code+' - Nom: '+nom)}">📲 Envoyer sur WhatsApp</a>`;
 }
 function ouvrirAdmin(){
-  if(document.getElementById('adminPass').value!=='GSIA2026'){alert('Mot de passe incorrect - à changer dans index.html');return;}
+  if(document.getElementById('adminPass').value!=='GSIA KGB66')
   let list=JSON.parse(localStorage.getItem('gsia_paiements')||'[]');
   document.getElementById('adminList').innerHTML=list.length?list.map((p,i)=>`<p>${i+1}. ${p.nom} - ${p.dem} - ${p.code} - ${p.date} - ${p.statut}</p>`).join(''):'Aucune demande pour le moment sur ce téléphone. En V2, les demandes seront centralisées.';
 }
