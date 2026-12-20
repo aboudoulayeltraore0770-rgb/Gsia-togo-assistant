@@ -2,10 +2,10 @@
 a{color:#0a6b2e} .topbar{background:#04231a;color:#fff;padding:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;border-bottom:1px solid #c9a227}
 .topbar nav{display:flex;gap:12px;flex-wrap:wrap} .topbar nav a{color:#fff;text-decoration:none;font-size:14px}
 .logo{font-size:18px} .logo span{color:#e8c766}
-.hero{background:linear-gradient(90deg,rgba(4,35,26,.92) 35%,rgba(4,35,26,.25)),url('hero.webp');background-size:cover;background-position:center right;color:#fff;padding:34px 18px;text-align:left;border-bottom:2px solid #c9a227;min-height:420px}
+.hero{background:linear-gradient(90deg,rgba(4,35,26,.88) 30%,rgba(4,35,26,.05) 70%),url('hero.webp');background-size:cover;background-position:82% center;background-repeat:no-repeat;color:#fff;padding:34px 18px;text-align:left;border-bottom:2px solid #c9a227;min-height:520px}
 .badge{background:rgba(0,0,0,.4);color:#e8c766;border:1px solid #c9a227;padding:6px 12px;border-radius:20px;font-size:12px;font-weight:bold}
 .hero h1{font-size:42px;line-height:1.1;margin:16px 0;color:#e8c766;font-family:Georgia,serif;text-shadow:0 2px 8px #000} .hero h1 em{color:#fff;font-style:normal;font-size:24px;font-family:Arial}
-.hero p{color:#f3e5b8;text-shadow:0 1px 4px #000;max-width:65%}
+.hero p{color:#f3e5b8;text-shadow:0 1px 4px #000;max-width:58%}
 .hero-btns{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
 .btn-primary{background:#c9a227;color:#04231a;padding:12px 20px;border-radius:25px;text-decoration:none;font-weight:bold}
 .btn-ghost{border:1px solid #e8c766;color:#e8c766;padding:10px 18px;border-radius:25px;text-decoration:none;background:rgba(0,0,0,.3)}
