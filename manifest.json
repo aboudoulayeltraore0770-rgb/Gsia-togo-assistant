@@ -1,0 +1,17 @@
+{
+  "name": "GSIA TOGO ASSISTANT",
+  "short_name": "GSIA Togo",
+  "description": "Vos démarches administratives au Togo simplifiées",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#04231a",
+  "theme_color": "#04231a",
+  "icons": [
+    {
+      "src": "hero.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
