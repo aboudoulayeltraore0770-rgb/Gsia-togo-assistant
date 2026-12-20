@@ -1,25 +1,28 @@
-*{box-sizing:border-box} body{margin:0;font-family:Arial,sans-serif;background:#f6f2e8;color:#111;line-height:1.5}
-a{color:#0a6b2e} .topbar{background:#0a3d1f;color:#fff;padding:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+*{box-sizing:border-box} body{margin:0;font-family:Arial,sans-serif;background:#06251a;color:#111;line-height:1.5}
+a{color:#0a6b2e} .topbar{background:#04231a;color:#fff;padding:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;border-bottom:1px solid #c9a227}
 .topbar nav{display:flex;gap:12px;flex-wrap:wrap} .topbar nav a{color:#fff;text-decoration:none;font-size:14px}
-.logo{font-size:18px} .logo span{color:#ffcc00}
-.hero{background:#0a3d1f;color:#fff;padding:28px 18px;text-align:center}
-.badge{background:#ffcc00;color:#111;padding:6px 12px;border-radius:20px;font-size:12px;font-weight:bold}
-.hero h1{font-size:32px;line-height:1.2;margin:16px 0} .hero h1 em{color:#ffcc00;font-style:normal}
-.hero-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:18px 0}
-.btn-primary{background:#ffcc00;color:#111;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:bold}
-.btn-ghost{border:2px solid #fff;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none}
-.btn-small{background:#fff;color:#0a3d1f;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:bold}
-.note{font-size:13px;opacity:.9;background:rgba(0,0,0,.25);padding:10px;border-radius:8px}
-.card{background:#fff;margin:14px;padding:18px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.logo{font-size:18px} .logo span{color:#e8c766}
+.hero{background:radial-gradient(circle at 80% 20%,#14532d,#04231a 65%);color:#fff;padding:34px 18px;text-align:left;border-bottom:2px solid #c9a227}
+.badge{background:transparent;color:#e8c766;border:1px solid #c9a227;padding:6px 12px;border-radius:20px;font-size:12px;font-weight:bold}
+.hero h1{font-size:42px;line-height:1.1;margin:16px 0;color:#e8c766;font-family:Georgia,serif} .hero h1 em{color:#fff;font-style:normal;font-size:24px;font-family:Arial}
+.hero p{color:#f3e5b8}
+.hero-btns{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.btn-primary{background:#c9a227;color:#04231a;padding:12px 20px;border-radius:25px;text-decoration:none;font-weight:bold}
+.btn-ghost{border:1px solid #e8c766;color:#e8c766;padding:10px 18px;border-radius:25px;text-decoration:none}
+.btn-small{background:#c9a227;color:#04231a;padding:8px 12px;border-radius:20px;text-decoration:none;font-weight:bold}
+.note{font-size:13px;color:#fff;background:rgba(0,0,0,.35);padding:10px;border-radius:8px;border:1px solid rgba(201,162,39,.5)}
+.card{background:#fffaf0;margin:14px;padding:18px;border-radius:18px;box-shadow:0 4px 14px rgba(0,0,0,.25);border:1px solid #e8c766}
 .kicker{color:#0a6b2e;font-weight:bold;letter-spacing:1px;font-size:13px}
-h2{font-size:24px;margin:6px 0 12px} input,select{width:100%;max-width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px;font-size:16px}
-button{background:#0a6b2e;color:#fff;border:0;padding:13px 18px;border-radius:8px;font-size:16px;font-weight:bold;width:100%;cursor:pointer;white-space:normal}
-button:hover{background:#084d21} .success{color:#0a6b2e;font-weight:bold}
-.price-box{background:#fff7d6;border:2px solid #ffcc00;padding:14px;border-radius:10px;margin-top:12px}
-.demarche-btn{background:#f0f7f1;color:#111;border:1px solid #0a6b2e;text-align:left;margin:6px 0}
-.detail{border-top:2px solid #ffcc00;margin-top:14px;padding-top:10px}
+h2{font-size:24px;margin:6px 0 12px;color:#04231a} input,select{width:100%;max-width:100%;padding:12px;margin:8px 0;border:1px solid #c9a227;border-radius:10px;font-size:16px;background:#fff}
+button{background:#0a3d1f;color:#e8c766;border:1px solid #c9a227;padding:13px 18px;border-radius:12px;font-size:16px;font-weight:bold;width:100%;cursor:pointer;white-space:normal}
+button:hover{background:#14532d} .success{color:#0a6b2e;font-weight:bold}
+.price-box{background:#04231a;color:#fff;border:2px solid #c9a227;padding:14px;border-radius:12px;margin-top:12px}
+#listeDemarches{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.demarche-btn{background:#04231a;color:#fff;border:1px solid #c9a227;text-align:center;margin:0;padding:16px 6px;font-size:14px;border-radius:14px}
+.demarche-btn small{color:#e8c766}
+.detail{border-top:2px solid #c9a227;margin-top:14px;padding-top:10px}
 .chatbox{height:220px;overflow-y:auto;border:1px solid #ddd;padding:10px;border-radius:8px;background:#fafafa}
 .msg{padding:8px 10px;border-radius:10px;margin:6px 0;max-width:85%} .msg.bot{background:#e8f5e9} .msg.user{background:#0a3d1f;color:#fff;margin-left:auto}
 .chat-input{display:flex;gap:8px} .chat-input button{width:auto}
 .btn-voice{background:#fff;color:#111;border:2px solid #111;margin-top:8px}
-footer{background:#111;color:#fff;text-align:center;padding:20px;font-size:14px} footer a{color:#ffcc00}
+footer{background:#02150f;color:#fff;text-align:center;padding:20px;font-size:14px} footer a{color:#e8c766}
