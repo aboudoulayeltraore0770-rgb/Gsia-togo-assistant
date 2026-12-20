@@ -1,5 +1,5 @@
 *{box-sizing:border-box} body{margin:0;font-family:Arial,sans-serif;background:#f6f2e8;color:#111;line-height:1.5}
-a{color:#0a6b2e} .topbar{background:#0a3d1f;color:#fff;padding:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10}
+a{color:#0a6b2e} .topbar{background:#0a3d1f;color:#fff;padding:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
 .topbar nav{display:flex;gap:12px;flex-wrap:wrap} .topbar nav a{color:#fff;text-decoration:none;font-size:14px}
 .logo{font-size:18px} .logo span{color:#ffcc00}
 .hero{background:#0a3d1f;color:#fff;padding:28px 18px;text-align:center}
@@ -12,8 +12,8 @@ a{color:#0a6b2e} .topbar{background:#0a3d1f;color:#fff;padding:12px;display:flex
 .note{font-size:13px;opacity:.9;background:rgba(0,0,0,.25);padding:10px;border-radius:8px}
 .card{background:#fff;margin:14px;padding:18px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
 .kicker{color:#0a6b2e;font-weight:bold;letter-spacing:1px;font-size:13px}
-h2{font-size:24px;margin:6px 0 12px} input,select{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px;font-size:16px}
-button{background:#0a6b2e;color:#fff;border:0;padding:13px 18px;border-radius:8px;font-size:16px;font-weight:bold;width:100%;cursor:pointer}
+h2{font-size:24px;margin:6px 0 12px} input,select{width:100%;max-width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px;font-size:16px}
+button{background:#0a6b2e;color:#fff;border:0;padding:13px 18px;border-radius:8px;font-size:16px;font-weight:bold;width:100%;cursor:pointer;white-space:normal}
 button:hover{background:#084d21} .success{color:#0a6b2e;font-weight:bold}
 .price-box{background:#fff7d6;border:2px solid #ffcc00;padding:14px;border-radius:10px;margin-top:12px}
 .demarche-btn{background:#f0f7f1;color:#111;border:1px solid #0a6b2e;text-align:left;margin:6px 0}
